@@ -1,0 +1,195 @@
+﻿Diagnose log at 2026-05-21T07:14:18Z
+
+AppPath: C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\mingw64\bin\
+Version: 2.5.0+d34930736e131ad80e5690e5634ced1808aff3e2
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26200)
+Reading environment variables... OK
+ Variables:
+HOMEPATH=\Users\sasikumar
+DriverData=C:\Windows\System32\Drivers\DriverData
+COMPUTERNAME=SASIKUMAR
+GIT_TRACE2_PARENT_SID=2b733638-b85d-44e6-8868-0aa379dd04ac
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+OneDrive=C:\Users\sasikumar\OneDrive
+EFC_9428_4126798990=1
+EnableLog=INFO
+SESSIONNAME=Console
+pt=C:\Program Files\Python311
+ANTIGRAVITY_TRAJECTORY_ID=49a9386c-9ec0-4757-b332-416af4414f5c
+PROCESSOR_REVISION=6001
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+UIPATH_DISABLE_MARKETPLACE_WIDGET=True
+USERNAME=sasikumar
+ANTIGRAVITY_EDITOR_APP_ROOT=c:\Users\sasikumar\AppData\Local\Programs\Antigravity\resources\app
+GIT_EXEC_PATH=C:/Program Files/Git/mingw64/libexec/git-core
+TEMP=C:\Users\SASIKU~1\AppData\Local\Temp
+LOCALAPPDATA=C:\Users\sasikumar\AppData\Local
+MSYSTEM=MINGW64
+TERM=xterm-256color
+PROCESSOR_IDENTIFIER=AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD
+COLORTERM=truecolor
+USERDOMAIN=SASIKUMAR
+Path=C:/Program Files/Git/mingw64/libexec/git-core;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\sasikumar\bin;C:\Program Files\Microsoft\jdk-17.0.17.10-hotspot\bin;C:\Program Files\Microsoft\jdk-25.0.1.8-hotspot\bin;C:\Program Files\Zulu\zulu-25\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Node.js;C:\Program Files\Python311;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\OpenRPA\;C:\Users\sasikumar\AppData\Local\Microsoft\WindowsApps;C:\Users\sasikumar\AppData\Roaming\npm;C:\Users\sasikumar\AppData\Local\Programs\Ollama;C:\Users\sasikumar\Downloads\flutter\bin;C:\Users\sasikumar\Downloads\platform-tools-latest-windows\platform-tools;C:\Users\sasikumar\AppData\Roaming\npm;C:\Program Files\Microsoft\jdk-17;C:\Users\sasikumar\AppData\Local\Programs\Antigravity\bin;C:\Users\sasikumar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\sasikumar\AppData\Local\Microsoft\WinGet\Packages\oschwartz10612.Poppler_Microsoft.Winget.Source_8wekyb3d8bbwe\poppler-25.07.0\Library\bin;
+PROCESSOR_LEVEL=23
+NUMBER_OF_PROCESSORS=12
+TMPDIR=C:\Users\SASIKU~1\AppData\Local\Temp
+VSCODE_IPC_HOOK=\\.\pipe\919d6339-1.107.0-main-sock
+EFC_9428_1592913036=1
+ProgramFiles(x86)=C:\Program Files (x86)
+PUBLIC=C:\Users\Public
+VSCODE_NLS_CONFIG={"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"C:\\Users\\sasikumar\\AppData\\Local\\Programs\\Antigravity\\resources\\app\\out\\nls.messages.json","locale":"en-us","availableLanguages":{}}
+CommonProgramFiles=C:\Program Files (x86)\Common Files
+TMP=C:\Users\SASIKU~1\AppData\Local\Temp
+ANTIGRAVITY_AGENT=1
+PLINK_PROTOCOL=ssh
+ProgramData=C:\ProgramData
+MSYS=disable_pcon
+ProgramFiles=C:\Program Files (x86)
+VSCODE_PID=23400
+VSCODE_CODE_CACHE_PATH=C:\Users\sasikumar\AppData\Roaming\Antigravity\CachedData\15487b3041e65228cae24980a3f796c905ef582c
+RlsSvcPort=22112
+ProgramW6432=C:\Program Files
+HOME=C:\Users\sasikumar
+LC_CTYPE=C.UTF-8
+CommonProgramW6432=C:\Program Files\Common Files
+LOGONSERVER=\\SASIKUMAR
+USERPROFILE=C:\Users\sasikumar
+SystemRoot=C:\WINDOWS
+USERDOMAIN_ROAMINGPROFILE=SASIKUMAR
+APPDATA=C:\Users\sasikumar\AppData\Roaming
+HOMEDRIVE=C:
+ACSetupSvcPort=23210
+PSModulePath=C:\Users\sasikumar\OneDrive\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules;C:\Program Files\OpenRPA\
+VSCODE_CWD=C:\Users\sasikumar\AppData\Local\Programs\Antigravity
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_23400_THSYHBCVLACGWRAI
+PROCESSOR_ARCHITEW6432=AMD64
+PROCESSOR_ARCHITECTURE=x86
+OS=Windows_NT
+ComSpec=C:\WINDOWS\system32\cmd.exe
+SystemDrive=C:
+windir=C:\WINDOWS
+OneDriveConsumer=C:\Users\sasikumar\OneDrive
+ALLUSERSPROFILE=C:\ProgramData
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\sasikumar\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\sasikumar\AppData\Local\Temp\11dc4609a34ceececc0ab7b2'... OK
+Reading from temporary file 'C:\Users\sasikumar\AppData\Local\Temp\11dc4609a34ceececc0ab7b2'... OK
+Deleting temporary file 'C:\Users\sasikumar\AppData\Local\Temp\11dc4609a34ceececc0ab7b2'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\sasikumar
+UserDataDirectoryPath: C:\Users\sasikumar\.gcm
+GetCurrentDirectory(): C:\Users\sasikumar\OneDrive\Documents\UiPath\Precot
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+ OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:52254/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.45.1.windows.1'
+Locating current repository...Git repository at 'C:/Users/sasikumar/OneDrive/Documents/UiPath/Precot/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=openssl
+file:C:/Program Files/Git/etc/gitconfig	http.sslcainfo=C:/Program Files/Git/mingw64/etc/ssl/certs/ca-bundle.crt
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/sasikumar/.gitconfig	user.name=Sasikumar
+file:C:/Users/sasikumar/.gitconfig	user.email=dtlpsasikumar@gmail.com
+file:C:/Users/sasikumar/.gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Users/sasikumar/.gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Users/sasikumar/.gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Users/sasikumar/.gitconfig	filter.lfs.required=true
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://sasikumarm1@github.com/sasikumarm1/Uipath_suitecrm.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\sasikumar\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\sasikumar\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+
